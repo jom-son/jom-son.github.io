@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*---offwhite and offblack---*/
+:root {
+    --bg: #f9f7ee;
+    --green: #caf900;
+    --blue: #3f00ff;
+}
+
+hr {
+    border-width: 1px;
+    margin: 1em;
+    border-style: solid;
+    color: var(--blue);
+}
+
+nav {
+    text-align: center;
+    font-size: 1em;
+    margin-top: 0.5em;
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: 600;
+    /*text-transform: uppercase;*/
+    color: var(--blue);
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    background-color: var(--green);
+    text-decoration: none;
+}
+
+a:visited {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+body {
+    margin-top: 1em;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 3em;
+    background-color: var(--bg);
+}
+
+.title {
+    text-align: center;
+    font-size: 5em;
+    font-family: "Inclusive Sans", sans-serif;
+    font-weight: bolder;
+    color: var(--blue);
+    /*background-color: var(--green);*/
+}
+
+.box {
+    margin-top: 2em;
+}
+
+h3 {
+    font-size: 1.6em;
+    font-family: "Inclusive Sans", sans-serif;
+    color: var(--blue);
+    padding-bottom: 0.3em;
+}
+
+h4 {
+    font-size: 1.1em;
+    font-family: "Inclusive Sans", sans-serif;
+    color: var(--blue);
+    padding-bottom: 0.2em;
+}
+
+p {
+    font-family: "Inclusive Sans", sans-serif;
+    color: var(--blue);
+}
+
+ul {
+    padding-left: 1em;
+}
+
+li {
+    font-family: "Inclusive Sans", sans-serif;
+    color: var(--blue);
+}
+
+/*media query*/
+
+@media (max-width: 600px) {
+    body {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .title {
+        font-size: 4em;
+    }
+}
