@@ -20,10 +20,10 @@
 
         <div class="box">
             <p>
-                Hello! I’m an Eora/Sydney-based designer who explores the intersection between illustration, digital
-                design, and motion graphics.<br /><br />
-                Driven by my love for telling stories, I believe in a playful approach to problem-solving, bringing out
-                the charm in mundanity, and designing with compassion and humanity. <br />
+                Hello! I'm Jom and I'm a designer living and working in Eora/Sydney. I like to explore the intersection
+                between illustration, digital design, and motion graphics through my practice.<br /><br />
+                Driven by my love for telling stories, I believe in taking a playful approach to problem-solving,
+                bringing out the charm in mundanity, and designing with compassion and humanity. <br />
             </p>
         </div>
         <div class="box">
@@ -34,12 +34,41 @@
             <div>
                 <br />
                 <p>
-                    You can view the rest of my design portfolio
+                    I invite you to check out my design portfolio
                     <a href="https://www.figma.com/deck/sFiVrpS3njPUUMTMHN2uma/Portfolio_JomSon?node-id=2116-204"
                         >here</a
-                    >&#9786;
+                    >
+                    &#9787;
                 </p>
             </div>
+
+            <div class="sun"><img src="img/bruh.gif" width="100" /></div>
         </div>
+
+        <script>
+            const dragElements = document.querySelectorAll(".sun");
+
+            function onMouseDrag(event, element) {
+                let leftValue = parseInt(window.getComputedStyle(element).left);
+                let topValue = parseInt(window.getComputedStyle(element).top);
+                element.style.left = `${leftValue + event.movementX}px`;
+                element.style.top = `${topValue + event.movementY}px`;
+            }
+
+            dragElements.forEach((element) => {
+                element.addEventListener("mousedown", (e) => {
+                    const onMove = (event) => onMouseDrag(event, element);
+
+                    document.addEventListener("mousemove", onMove);
+                    document.addEventListener(
+                        "mouseup",
+                        () => {
+                            document.removeEventListener("mousemove", onMove);
+                        },
+                        { once: true }
+                    );
+                });
+            });
+        </script>
     </body>
 </html>
